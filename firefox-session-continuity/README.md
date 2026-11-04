@@ -1,5 +1,7 @@
 # Session Continuity
 
+Maintained in [Unity Continuity Companion](../README.md) as part of [Unity Advanced](https://github.com/MukhilDharan5/Unity/blob/main/docs/advanced.md). The extension can use the compatible Linux or Windows native host.
+
 A Firefox desktop extension that keeps the last active eligible page, finite HTML5 media positions, reading positions, and explicitly approved nonsensitive form values in **Browser Local Storage**.
 
 **Minimum Firefox: 153.0.** Tested versions and exact results are recorded in [verification](docs/VERIFICATION.md). This is a working implementation with bounded website support, not a claim of production readiness or universal restoration.
@@ -35,7 +37,7 @@ pnpm test:firefox
 pnpm package
 ```
 
-`FIREFOX_BINARY` may select another Firefox executable for the integration suite. `node tests/firefox/restart.mjs` uses `FIREFOX_TEST_BINARY` or the portable Nightly location described in [testing](docs/TESTING.md). Test scripts create project-local, isolated profiles and only terminate processes they started.
+`FIREFOX_BINARY` may select another Firefox executable for the integration suite. `node tests/firefox/restart.mjs` uses `FIREFOX_TEST_BINARY` or the portable Nightly location described in [testing](docs/TESTING.md). Test scripts create project-local, isolated profiles and only terminate processes they started. The optional `pnpm test:unity` integration test uses the adjacent Unity Linux source by default; set `UNITY_LINUX_ROOT` to another matching Linux checkout.
 
 The content source consists of ES modules bundled into one classic content script by esbuild. Background and UI modules load natively. Rebuild after editing content modules; packaging uses the current `extension/` files.
 

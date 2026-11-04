@@ -5,10 +5,11 @@ import {execFileSync,spawn} from 'node:child_process';
 import {mkdtemp,rm} from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
+import {fileURLToPath} from 'node:url';
 import {startFirefox,until,wait} from './marionette.mjs';
 import {createFixtureServer} from '../fixtures/server.mjs';
 
-const linux=path.resolve('../../Unity_Linux');
+const linux=path.resolve(process.env.UNITY_LINUX_ROOT||fileURLToPath(new URL('../../../../Unity_Linux/',import.meta.url)));
 const temp=await mkdtemp(path.join(os.tmpdir(),'unity-firefox-browser-'));
 const prefix=path.join(temp,'prefix'),native=path.join(temp,'native'),state=path.join(temp,'state');
 let daemon,run,fixture;

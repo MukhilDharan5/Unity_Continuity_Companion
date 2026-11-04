@@ -1,6 +1,6 @@
 # Unity Linux native companion
 
-The extension communicates with the `unityd` receiver in [Unity Linux](../../../Unity_Linux/README.md). Both ends are opt-in: enable **Settings → Enable Firefox extension** in Unity, then **Settings & privacy → Connect to Unity Linux** in the extension. The Linux **Firefox** page shows connected profiles and saved pages, with **Restore** and **Restore last active** buttons. A paired phone is not required.
+The extension communicates with the `unityd` receiver in [Unity Linux](https://github.com/MukhilDharan5/Unity_Linux/blob/main/README.md). Both ends are opt-in: enable **Settings → Enable Firefox extension** in Unity, then **Settings & privacy → Connect to Unity Linux** in the extension. The Linux **Firefox** page shows connected profiles and saved pages, with **Restore** and **Restore last active** buttons. A paired phone is not required.
 
 ## Install
 
