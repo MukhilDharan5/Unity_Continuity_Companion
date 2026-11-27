@@ -2,6 +2,10 @@
 
 The Firefox extension repository for [Unity](https://github.com/MukhilDharan5/Unity). It owns browser session continuity: page checkpoints, media/reading positions, browser-local storage, restoration and extension permissions.
 
+![Firefox Session Continuity settings](firefox-session-continuity/docs/screenshots/options.png)
+
+The screenshot shows the extension settings with no saved browsing context.
+
 The extension source, build tools, packages and tests live in [firefox-session-continuity](firefox-session-continuity/README.md). Run its Node/pnpm build and test commands from that directory. It works locally without a desktop Unity service. Optional native integration supports the compatible Linux and Windows hosts; those host implementations stay in their respective platform repositories.
 
 Browser/native continuity is part of [Unity Advanced](https://github.com/MukhilDharan5/Unity/blob/main/docs/advanced.md). [Unity Core](https://github.com/MukhilDharan5/Unity/blob/main/docs/core.md) remains the communication layer; browser capture, storage, permissions and restoration are not Core responsibilities. The repository split does not add new tier-specific builds or security guarantees.
